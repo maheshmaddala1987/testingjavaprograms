@@ -8,12 +8,12 @@ public class CapitalizeWords {
 
         String[] words = s.split(" ");
 
-        System.out.print(words[0]);
+        //System.out.print(words[0]);
 
-        for (int i = 1; i < words.length; i++) {
+        for (int i = 0; i < words.length; i++) {
 
-            System.out.print(" "
-                    + Character.toUpperCase(words[i].charAt(0))
+            System.out.print(" "+
+                    Character.toUpperCase(words[i].charAt(0))
                     + words[i].substring(1));
         }
     }

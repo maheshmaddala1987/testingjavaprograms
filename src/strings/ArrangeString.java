@@ -32,6 +32,8 @@ public class ArrangeString {
             }
         }
 
-        System.out.println(vowels + consonants + symbols);
+        System.out.println(vowels);
+        System.out.println(consonants);
+        System.out.println(symbols);
     }
 }

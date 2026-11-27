@@ -12,6 +12,8 @@ public class ArrangeArray {
             if (a[i] == 0)
                 zeroCount++;
         }
+        
+        System.out.println(zeroCount);
 
         // Fill zeros first, then ones in the same array
         for (int i = 0; i < zeroCount; i++) {
@@ -21,6 +23,11 @@ public class ArrangeArray {
             a[i] = 1;
         }
 
+        for (int i = 0; i < a.length; i++) {
+           System.out.println(a[i]);
+        }
+        
+        
         System.out.println(Arrays.toString(a));
     }
 }

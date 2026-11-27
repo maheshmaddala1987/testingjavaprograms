@@ -12,8 +12,6 @@ public class Programa3b2c4Toaaabbcccc {
             char ch = s.charAt(i);
             int count = s.charAt(i + 1) - '0';
             
-            System.out.println(count);
-
             for (int j = 0; j < count; j++) {
                 result += ch;
             }
